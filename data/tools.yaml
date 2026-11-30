@@ -2,8 +2,8 @@
   slug: stealth-browser-mcp
   repo: vibheksoni/stealth-browser-mcp
   url: https://github.com/vibheksoni/stealth-browser-mcp
-  stars: 3387
-  last_push: '2026-11-23'
+  stars: 3400
+  last_push: '2026-11-30'
   license: MIT
   language: Python
   description: 'Stealth browser automation for AI agents over MCP and the Chrome DevTools Protocol: navigation, network hooks, DOM extraction, and pixel-accurate UI cloning.'
@@ -15,7 +15,7 @@
   slug: jshook-reverse-tool
   repo: wuji66dde/jshook-reverse-tool
   url: https://github.com/wuji66dde/jshook-reverse-tool
-  stars: 189
+  stars: 190
   last_push: '2025-12-01'
   license: None
   language: TypeScript
@@ -28,7 +28,7 @@
   slug: humanify
   repo: jehna/humanify
   url: https://github.com/jehna/humanify
-  stars: 3306
+  stars: 3316
   last_push: '2026-11-17'
   license: MIT
   language: Rust
@@ -41,7 +41,7 @@
   slug: ndb
   repo: GoogleChromeLabs/ndb
   url: https://github.com/GoogleChromeLabs/ndb
-  stars: 10855
+  stars: 10853
   last_push: '2022-05-26'
   license: Apache-2.0
   language: JavaScript
@@ -55,8 +55,8 @@
   slug: vscode-js-debug
   repo: microsoft/vscode-js-debug
   url: https://github.com/microsoft/vscode-js-debug
-  stars: 1993
-  last_push: '2026-11-23'
+  stars: 1995
+  last_push: '2026-11-30'
   license: MIT
   language: TypeScript
   description: A DAP-compatible JavaScript debugger. Used in VS Code, VS, + more
@@ -68,21 +68,21 @@
   slug: disable-devtool
   repo: theajack/disable-devtool
   url: https://github.com/theajack/disable-devtool
-  stars: 3589
+  stars: 3595
   last_push: '2026-05-29'
   license: MIT
   language: TypeScript
   description: Disable web developer tools from the f12 button, right-click and browser menu
   latest_release: v0.3.7 (2023-12-22)
-  status: active
+  status: stale
   when_to_use: Reference target — study its detection tricks to know what defenses your RE setup must defeat.
   category: anti-anti-debug
 - name: AntiDebug_Breaker
   slug: antidebug-breaker
   repo: 0xsdeo/AntiDebug_Breaker
   url: https://github.com/0xsdeo/AntiDebug_Breaker
-  stars: 2263
-  last_push: '2026-09-21'
+  stars: 2273
+  last_push: '2026-11-26'
   license: None
   language: JavaScript
   description: JavaScript Reverse Tools -- JS逆向工具
@@ -107,8 +107,8 @@
   slug: browsers-benchmark
   repo: techinz/browsers-benchmark
   url: https://github.com/techinz/browsers-benchmark
-  stars: 431
-  last_push: '2026-11-23'
+  stars: 448
+  last_push: '2026-11-25'
   license: MIT
   language: Python
   description: Browser automation engine benchmark - Test bypass rates, performance & stealth against Cloudflare, DataDome, reCAPTCHA, Kasada, Imperva, Akamai, PerimeterX  and other bot detection systems.
@@ -121,7 +121,7 @@
   slug: creepjs
   repo: abrahamjuliot/creepjs
   url: https://github.com/abrahamjuliot/creepjs
-  stars: 2558
+  stars: 2562
   last_push: '2026-06-11'
   license: MIT
   language: TypeScript
@@ -148,8 +148,8 @@
   slug: scrapling
   repo: D4Vinci/Scrapling
   url: https://github.com/D4Vinci/Scrapling
-  stars: 105244
-  last_push: '2026-11-23'
+  stars: 107250
+  last_push: '2026-11-30'
   license: BSD-3-Clause
   language: Python
   description: '🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don''t be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily
@@ -162,8 +162,8 @@
   slug: camoufox
   repo: daijro/camoufox
   url: https://github.com/daijro/camoufox
-  stars: 13597
-  last_push: '2026-11-22'
+  stars: 14014
+  last_push: '2026-11-29'
   license: MPL-2.0
   language: C
   description: 🦊 Anti-detect browser
@@ -175,7 +175,7 @@
   slug: undetected-chromedriver
   repo: ultrafunkamsterdam/undetected-chromedriver
   url: https://github.com/ultrafunkamsterdam/undetected-chromedriver
-  stars: 12917
+  stars: 12918
   last_push: '2025-07-05'
   license: GPL-3.0
   language: Python
@@ -188,7 +188,7 @@
   slug: patchright
   repo: Kaliiiiiiiiii-Vinyzu/patchright
   url: https://github.com/Kaliiiiiiiiii-Vinyzu/patchright
-  stars: 5237
+  stars: 5306
   last_push: '2026-11-13'
   license: Apache-2.0
   language: TypeScript
@@ -201,7 +201,7 @@
   slug: nodriver
   repo: ultrafunkamsterdam/nodriver
   url: https://github.com/ultrafunkamsterdam/nodriver
-  stars: 4959
+  stars: 4975
   last_push: '2026-10-26'
   license: AGPL-3.0
   language: Python
@@ -215,8 +215,8 @@
   slug: botbrowser
   repo: botswin/BotBrowser
   url: https://github.com/botswin/BotBrowser
-  stars: 2669
-  last_push: '2026-11-23'
+  stars: 2676
+  last_push: '2026-11-29'
   license: MIT
   language: TypeScript
   description: 'Advanced Privacy Browser Core with Unified Fingerprint Defense: Cloudflare, Akamai, Kasada, Shape, DataDome, PerimeterX, hCaptcha, FunCaptcha, Imperva, reCAPTCHA, ThreatMetrix, Adscore'
@@ -228,7 +228,7 @@
   slug: zendriver
   repo: cdpdriver/zendriver
   url: https://github.com/cdpdriver/zendriver
-  stars: 1486
+  stars: 1489
   last_push: '2026-11-21'
   license: AGPL-3.0
   language: Python
@@ -241,7 +241,7 @@
   slug: rebrowser-patches
   repo: rebrowser/rebrowser-patches
   url: https://github.com/rebrowser/rebrowser-patches
-  stars: 1472
+  stars: 1482
   last_push: '2026-11-02'
   license: MIT
   language: JavaScript
@@ -256,7 +256,7 @@
   repo: babel/babel
   url: https://github.com/babel/babel
   stars: 44076
-  last_push: '2026-11-23'
+  last_push: '2026-11-30'
   license: MIT
   language: TypeScript
   description: 🐠 Babel is a compiler for writing next generation JavaScript.
@@ -268,8 +268,8 @@
   slug: swc
   repo: swc-project/swc
   url: https://github.com/swc-project/swc
-  stars: 34221
-  last_push: '2026-11-23'
+  stars: 34222
+  last_push: '2026-11-30'
   license: Apache-2.0
   language: Rust
   description: Rust-based platform for the Web
@@ -281,8 +281,8 @@
   slug: ast-grep
   repo: ast-grep/ast-grep
   url: https://github.com/ast-grep/ast-grep
-  stars: 16671
-  last_push: '2026-11-23'
+  stars: 16788
+  last_push: '2026-11-30'
   license: MIT
   language: Rust
   description: ⚡A CLI tool for code structural search, lint and rewriting. Written in Rust
@@ -294,7 +294,7 @@
   slug: jscodeshift
   repo: meta/jscodeshift
   url: https://github.com/meta/jscodeshift
-  stars: 10048
+  stars: 10050
   last_push: '2026-11-14'
   license: MIT
   language: JavaScript
@@ -308,8 +308,8 @@
   slug: joern
   repo: joernio/joern
   url: https://github.com/joernio/joern
-  stars: 3662
-  last_push: '2026-11-23'
+  stars: 3678
+  last_push: '2026-11-30'
   license: Apache-2.0
   language: Scala
   description: Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc
@@ -321,8 +321,8 @@
   slug: playwright
   repo: microsoft/playwright
   url: https://github.com/microsoft/playwright
-  stars: 100903
-  last_push: '2026-11-23'
+  stars: 101406
+  last_push: '2026-11-30'
   license: Apache-2.0
   language: TypeScript
   description: 'Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. '
@@ -334,8 +334,8 @@
   slug: puppeteer
   repo: puppeteer/puppeteer
   url: https://github.com/puppeteer/puppeteer
-  stars: 95895
-  last_push: '2026-11-23'
+  stars: 95920
+  last_push: '2026-11-30'
   license: Apache-2.0
   language: TypeScript
   description: JavaScript API for Chrome and Firefox
@@ -347,11 +347,11 @@
   slug: chromedp
   repo: chromedp/chromedp
   url: https://github.com/chromedp/chromedp
-  stars: 13380
-  last_push: '2026-11-18'
+  stars: 13390
+  last_push: '2026-11-30'
   license: MIT
   language: Go
-  description: A faster, simpler way to drive browsers supporting the Chrome DevTools Protocol.
+  description: 'Drive Chrome from Go over the Chrome DevTools Protocol: browser automation, web scraping, testing, screenshots and PDFs. No Node, Selenium or WebDriver.'
   latest_release: v0.15.1 (2026-04-01)
   status: active
   when_to_use: Driving Chrome from Go without a Node bridge, ideal for scrapers and CI tools built in Go.
@@ -360,7 +360,7 @@
   slug: eruda
   repo: liriliri/eruda
   url: https://github.com/liriliri/eruda
-  stars: 21252
+  stars: 21261
   last_push: '2025-08-01'
   license: MIT
   language: JavaScript
@@ -373,8 +373,8 @@
   slug: violentmonkey
   repo: violentmonkey/violentmonkey
   url: https://github.com/violentmonkey/violentmonkey
-  stars: 9229
-  last_push: '2026-11-23'
+  stars: 9267
+  last_push: '2026-11-30'
   license: MIT
   language: JavaScript
   description: Violentmonkey provides userscripts support for browsers. It works on browsers with WebExtensions support.
@@ -386,8 +386,8 @@
   slug: requestly
   repo: requestly/requestly
   url: https://github.com/requestly/requestly
-  stars: 6767
-  last_push: '2026-11-23'
+  stars: 6771
+  last_push: '2026-11-30'
   license: NOASSERTION
   language: null
   description: Community hub for Requestly API Client — bugs, feature requests, and roadmap. The privacy-first Postman alternative.
@@ -428,7 +428,7 @@
   repo: webpack/webpack-bundle-analyzer
   renamed_from: webpack-contrib/webpack-bundle-analyzer
   url: https://github.com/webpack/webpack-bundle-analyzer
-  stars: 12659
+  stars: 12656
   last_push: '2026-11-16'
   license: MIT
   language: JavaScript
@@ -442,7 +442,7 @@
   slug: source-map-explorer
   repo: danvk/source-map-explorer
   url: https://github.com/danvk/source-map-explorer
-  stars: 3928
+  stars: 3927
   last_push: '2023-03-14'
   license: Apache-2.0
   language: TypeScript
@@ -455,8 +455,8 @@
   slug: wakaru
   repo: pionxzh/wakaru
   url: https://github.com/pionxzh/wakaru
-  stars: 1106
-  last_push: '2026-11-22'
+  stars: 1116
+  last_push: '2026-11-30'
   license: Apache-2.0
   language: Rust
   description: 🔪📦 Javascript decompiler for modern frontend
@@ -481,8 +481,8 @@
   slug: wirebrowser
   repo: fcavallarin/wirebrowser
   url: https://github.com/fcavallarin/wirebrowser
-  stars: 511
-  last_push: '2026-11-21'
+  stars: 513
+  last_push: '2026-11-30'
   license: MIT
   language: JavaScript
   description: Wirebrowser is a CDP-based runtime instrumentation platform for the browser. Think Frida, but for JavaScript running in Chrome — without monkeypatching.
@@ -520,8 +520,8 @@
   slug: webcrack
   repo: j4k0xb/webcrack
   url: https://github.com/j4k0xb/webcrack
-  stars: 3079
-  last_push: '2026-11-19'
+  stars: 3098
+  last_push: '2026-11-27'
   license: MIT
   language: TypeScript
   description: Deobfuscate obfuscator.io, unminify and unpack bundled javascript
@@ -547,7 +547,7 @@
   slug: synchrony
   repo: relative/synchrony
   url: https://github.com/relative/synchrony
-  stars: 1267
+  stars: 1270
   last_push: '2026-07-07'
   license: GPL-3.0
   language: TypeScript
@@ -573,7 +573,7 @@
   slug: obfuscator-io-deobfuscator
   repo: ben-sb/obfuscator-io-deobfuscator
   url: https://github.com/ben-sb/obfuscator-io-deobfuscator
-  stars: 811
+  stars: 815
   last_push: '2026-08-09'
   license: Apache-2.0
   language: TypeScript
@@ -586,7 +586,7 @@
   slug: restringer
   repo: HumanSecurity/restringer
   url: https://github.com/HumanSecurity/restringer
-  stars: 616
+  stars: 623
   last_push: '2025-12-07'
   license: MIT
   language: JavaScript
@@ -639,7 +639,7 @@
   repo: Ciarands/jscrambler-deobfuscator
   url: https://github.com/Ciarands/jscrambler-deobfuscator
   stars: 64
-  last_push: '2026-11-20'
+  last_push: '2026-11-24'
   license: None
   language: TypeScript
   description: Deobfuscator for JScrambler Enterprise obfuscation
@@ -678,8 +678,8 @@
   slug: asar
   repo: electron/asar
   url: https://github.com/electron/asar
-  stars: 2894
-  last_push: '2026-11-18'
+  stars: 2899
+  last_push: '2026-11-24'
   license: MIT
   language: TypeScript
   description: Simple extensive tar-like archive format with indexing
@@ -705,7 +705,7 @@
   slug: ghidra-nodejs
   repo: PositiveTechnologies/ghidra_nodejs
   url: https://github.com/PositiveTechnologies/ghidra_nodejs
-  stars: 386
+  stars: 387
   last_push: '2021-03-04'
   license: None
   language: Java
@@ -720,7 +720,7 @@
   slug: fingerprint-generator
   repo: scrapfly/fingerprint-generator
   url: https://github.com/scrapfly/fingerprint-generator
-  stars: 173
+  stars: 175
   last_push: '2026-02-18'
   license: Apache-2.0
   language: Python
@@ -733,8 +733,8 @@
   slug: react-devtools
   repo: react/react
   url: https://github.com/react/react
-  stars: 252902
-  last_push: '2026-11-23'
+  stars: 252975
+  last_push: '2026-11-30'
   license: MIT
   language: JavaScript
   description: The library for web and native user interfaces.
@@ -748,8 +748,8 @@
   slug: angular-devtools
   repo: angular/angular
   url: https://github.com/angular/angular/tree/main/devtools
-  stars: 101562
-  last_push: '2026-11-23'
+  stars: 101629
+  last_push: '2026-11-25'
   license: MIT
   language: TypeScript
   description: Deliver web apps with confidence 🚀
@@ -762,7 +762,7 @@
   slug: react-scan
   repo: aidenybai/react-scan
   url: https://github.com/aidenybai/react-scan
-  stars: 21881
+  stars: 21883
   last_push: '2026-08-16'
   license: MIT
   language: TypeScript
@@ -775,8 +775,8 @@
   slug: redux-devtools
   repo: reduxjs/redux-devtools
   url: https://github.com/reduxjs/redux-devtools
-  stars: 14375
-  last_push: '2026-11-22'
+  stars: 14376
+  last_push: '2026-11-30'
   license: MIT
   language: TypeScript
   description: DevTools for Redux with hot reloading, action replay, and customizable UI
@@ -788,8 +788,8 @@
   slug: vue-devtools
   repo: vuejs/devtools
   url: https://github.com/vuejs/devtools
-  stars: 2948
-  last_push: '2026-11-20'
+  stars: 2951
+  last_push: '2026-11-30'
   license: MIT
   language: TypeScript
   description: ⚙️ Devtools for debugging Vue.js applications.
@@ -843,7 +843,7 @@
   slug: hermes-dec
   repo: P1sec/hermes-dec
   url: https://github.com/P1sec/hermes-dec
-  stars: 1253
+  stars: 1256
   last_push: '2026-10-15'
   license: AGPL-3.0
   language: Python
@@ -857,7 +857,7 @@
   slug: hbctool
   repo: bongtrop/hbctool
   url: https://github.com/bongtrop/hbctool
-  stars: 647
+  stars: 649
   last_push: '2023-12-10'
   license: MIT
   language: Python
@@ -870,7 +870,7 @@
   slug: hermes-decomp
   repo: SymbioticSec/hermes-decomp
   url: https://github.com/SymbioticSec/hermes-decomp
-  stars: 218
+  stars: 225
   last_push: '2026-10-14'
   license: MIT
   language: Rust
@@ -885,7 +885,7 @@
   category: mcp-toolkit
   when_to_use: 'Drive a live Chrome/CDP debugger from an AI agent for JS reverse engineering: breakpoint-by-text, break-on-XHR, evaluate in a paused frame, export network bodies.'
   why_added: Second MCP toolkit beyond jshookmcp, focused on live CDP debugging primitives for agent-driven RE.
-  stars: 3090
+  stars: 3108
   last_push: '2026-09-03'
   license: Apache-2.0
   language: TypeScript
@@ -895,8 +895,8 @@
   slug: jshookmcp
   repo: vmoranv/jshookmcp
   url: https://github.com/vmoranv/jshookmcp
-  stars: 2125
-  last_push: '2026-11-23'
+  stars: 2140
+  last_push: '2026-11-30'
   license: AGPL-3.0
   language: TypeScript
   description: A search-first, profile-aware reverse-engineering workspace for AI agents — 735 tools across 36 domains in one MCP server.
@@ -908,8 +908,8 @@
   slug: memlab
   repo: meta/memlab
   url: https://github.com/meta/memlab
-  stars: 5095
-  last_push: '2026-11-23'
+  stars: 5096
+  last_push: '2026-11-30'
   license: MIT
   language: TypeScript
   description: A framework for finding JavaScript memory leaks and analyzing heap snapshots
@@ -922,8 +922,8 @@
   slug: frida
   repo: frida/frida
   url: https://github.com/frida/frida
-  stars: 22912
-  last_push: '2026-11-20'
+  stars: 23090
+  last_push: '2026-11-30'
   license: NOASSERTION
   language: Meson
   description: Main repo for hosting release binaries
@@ -935,7 +935,7 @@
   slug: objection
   repo: sensepost/objection
   url: https://github.com/sensepost/objection
-  stars: 9533
+  stars: 9545
   last_push: '2026-10-27'
   license: GPL-3.0
   language: Python
@@ -948,7 +948,7 @@
   slug: lief
   repo: lief-project/LIEF
   url: https://github.com/lief-project/LIEF
-  stars: 5679
+  stars: 5685
   last_push: '2026-11-17'
   license: Apache-2.0
   language: C++
@@ -961,8 +961,8 @@
   slug: r2frida
   repo: nowsecure/r2frida
   url: https://github.com/nowsecure/r2frida
-  stars: 1457
-  last_push: '2026-11-21'
+  stars: 1459
+  last_push: '2026-11-30'
   license: MIT
   language: TypeScript
   description: Radare2 and Frida better together.
@@ -974,7 +974,7 @@
   slug: dwarf
   repo: iGio90/Dwarf
   url: https://github.com/iGio90/Dwarf
-  stars: 1324
+  stars: 1323
   last_push: '2024-05-16'
   license: GPL-3.0
   language: Python
@@ -987,8 +987,8 @@
   slug: frida-gum
   repo: frida/frida-gum
   url: https://github.com/frida/frida-gum
-  stars: 1051
-  last_push: '2026-11-23'
+  stars: 1053
+  last_push: '2026-11-30'
   license: NOASSERTION
   language: C
   description: Cross-platform instrumentation and introspection library written in C
@@ -1001,7 +1001,7 @@
   repo: frida/frida-node
   url: https://github.com/frida/frida-node
   stars: 331
-  last_push: '2026-11-20'
+  last_push: '2026-11-30'
   license: None
   language: Python
   description: Frida Node.js bindings
@@ -1013,7 +1013,7 @@
   slug: mitmproxy
   repo: mitmproxy/mitmproxy
   url: https://github.com/mitmproxy/mitmproxy
-  stars: 47154
+  stars: 47266
   last_push: '2026-11-23'
   license: MIT
   language: Python
@@ -1026,7 +1026,7 @@
   slug: http-toolkit
   repo: httptoolkit/httptoolkit
   url: https://github.com/httptoolkit/httptoolkit
-  stars: 3678
+  stars: 3677
   last_push: '2026-02-04'
   license: None
   language: null
@@ -1039,8 +1039,8 @@
   slug: caido
   repo: caido/caido
   url: https://github.com/caido/caido
-  stars: 2749
-  last_push: '2026-11-13'
+  stars: 2760
+  last_push: '2026-11-27'
   license: None
   language: Shell
   description: 🚀 Caido releases, wiki and roadmap
@@ -1052,7 +1052,7 @@
   slug: heresy
   repo: Pilfer/heresy
   url: https://github.com/Pilfer/heresy
-  stars: 125
+  stars: 126
   last_push: '2024-11-19'
   license: MIT
   language: TypeScript
@@ -1065,8 +1065,8 @@
   slug: replay-devtools
   repo: replayio/devtools
   url: https://github.com/replayio/devtools
-  stars: 725
-  last_push: '2026-11-20'
+  stars: 726
+  last_push: '2026-11-30'
   license: NOASSERTION
   language: TypeScript
   description: Replay.io DevTools
@@ -1078,7 +1078,7 @@
   slug: browser-fingerprinting-analysis
   repo: niespodd/browser-fingerprinting
   url: https://github.com/niespodd/browser-fingerprinting
-  stars: 5170
+  stars: 5175
   last_push: '2026-07-27'
   license: None
   language: JavaScript
@@ -1091,8 +1091,8 @@
   slug: curl-cffi
   repo: lexiforest/curl_cffi
   url: https://github.com/lexiforest/curl_cffi
-  stars: 6913
-  last_push: '2026-11-23'
+  stars: 6940
+  last_push: '2026-11-29'
   license: MIT
   language: Python
   description: Python binding for curl-impersonate fork via cffi. A http client that can impersonate browser tls/ja3/http2 fingerprints.
@@ -1104,8 +1104,8 @@
   slug: tls-client
   repo: bogdanfinn/tls-client
   url: https://github.com/bogdanfinn/tls-client
-  stars: 1951
-  last_push: '2026-11-18'
+  stars: 1956
+  last_push: '2026-11-29'
   license: BSD-3-Clause
   language: Go
   description: 'net/http.Client like HTTP Client with options to select specific client TLS Fingerprints to use for requests. '
@@ -1117,8 +1117,8 @@
   slug: burp-awesome-tls
   repo: sleeyax/burp-awesome-tls
   url: https://github.com/sleeyax/burp-awesome-tls
-  stars: 1918
-  last_push: '2026-11-20'
+  stars: 1920
+  last_push: '2026-11-27'
   license: GPL-3.0
   language: Go
   description: Burp extension to evade TLS fingerprinting. Bypass WAF, spoof any browser.
@@ -1130,7 +1130,7 @@
   slug: httpcloak
   repo: sardanioss/httpcloak
   url: https://github.com/sardanioss/httpcloak
-  stars: 1389
+  stars: 1397
   last_push: '2026-11-14'
   license: MIT
   language: Go
@@ -1144,8 +1144,8 @@
   slug: wreq
   repo: 0x676e67/wreq
   url: https://github.com/0x676e67/wreq
-  stars: 1127
-  last_push: '2026-11-23'
+  stars: 1135
+  last_push: '2026-11-30'
   license: Apache-2.0
   language: Rust
   description: An ergonomic, privacy-aware Rust HTTP Client
@@ -1157,7 +1157,7 @@
   slug: bypass-bot-detection
   repo: PortSwigger/bypass-bot-detection
   url: https://github.com/PortSwigger/bypass-bot-detection
-  stars: 505
+  stars: 503
   last_push: '2025-09-09'
   license: Apache-2.0
   language: Java
@@ -1183,10 +1183,10 @@
   slug: nginx-ssl-fingerprint
   repo: phuslu/nginx-ssl-fingerprint
   url: https://github.com/phuslu/nginx-ssl-fingerprint
-  stars: 253
-  last_push: '2026-11-22'
+  stars: 255
+  last_push: '2026-11-26'
   license: BSD-2-Clause
-  language: C
+  language: Python
   description: High performance  ja3 ja4 and http2 fingerprint for nginx.
   status: active
   when_to_use: Use when standing up a self-hosted test harness on nginx to capture realistic JA3/JA4/H2 of scrapers, mobile apps, and stealth browsers.
@@ -1209,8 +1209,8 @@
   slug: perfetto
   repo: google/perfetto
   url: https://github.com/google/perfetto
-  stars: 6826
-  last_push: '2026-11-23'
+  stars: 6861
+  last_push: '2026-11-30'
   license: Apache-2.0
   language: C++
   description: Production-grade client-side tracing, profiling, and analysis for complex software systems.
@@ -1222,8 +1222,8 @@
   slug: binaryen
   repo: WebAssembly/binaryen
   url: https://github.com/WebAssembly/binaryen
-  stars: 8689
-  last_push: '2026-11-23'
+  stars: 8698
+  last_push: '2026-11-30'
   license: Apache-2.0
   language: WebAssembly
   description: Optimizer and compiler/toolchain library for WebAssembly
@@ -1235,8 +1235,8 @@
   slug: wabt
   repo: WebAssembly/wabt
   url: https://github.com/WebAssembly/wabt
-  stars: 8218
-  last_push: '2026-11-23'
+  stars: 8226
+  last_push: '2026-11-30'
   license: Apache-2.0
   language: C++
   description: The WebAssembly Binary Toolkit
@@ -1248,8 +1248,8 @@
   slug: wasm-tools
   repo: bytecodealliance/wasm-tools
   url: https://github.com/bytecodealliance/wasm-tools
-  stars: 1819
-  last_push: '2026-11-21'
+  stars: 1822
+  last_push: '2026-11-30'
   license: Apache-2.0
   language: Rust
   description: ' CLI and Rust libraries for low-level manipulation of WebAssembly modules '
@@ -1291,7 +1291,7 @@
   slug: notdec
   repo: NotDec/NotDec
   url: https://github.com/NotDec/NotDec
-  stars: 96
+  stars: 97
   last_push: '2026-11-23'
   license: None
   language: C++
@@ -1306,7 +1306,7 @@
   category: wasm-reverse
   when_to_use: Transpile a .wasm module to readable JS with control-flow reconstruction (if/else, loops) when wasm-decompile output is too low-level to follow.
   why_added: Fills the gap between WABT's wasm-decompile and manual analysis by reconstructing control flow.
-  stars: 14
+  stars: 15
   last_push: '2026-02-27'
   license: None
   language: JavaScript
