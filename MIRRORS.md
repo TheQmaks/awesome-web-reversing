@@ -45,8 +45,6 @@ Mirrors preserve upstream `LICENSE` and history verbatim — this is an archive,
 | [danvk/source-map-explorer](https://github.com/danvk/source-map-explorer) | [danvk__source-map-explorer](https://github.com/Web-Reversing-Tools/danvk__source-map-explorer) | ✅ |
 | [doyensec/electronegativity](https://github.com/doyensec/electronegativity) | [doyensec__electronegativity](https://github.com/Web-Reversing-Tools/doyensec__electronegativity) | ✅ |
 | [electron/asar](https://github.com/electron/asar) | [electron__asar](https://github.com/Web-Reversing-Tools/electron__asar) | ⚠️ push |
-| [facebook/jscodeshift](https://github.com/facebook/jscodeshift) | [facebook__jscodeshift](https://github.com/Web-Reversing-Tools/facebook__jscodeshift) | ✅ |
-| [facebook/memlab](https://github.com/facebook/memlab) | [facebook__memlab](https://github.com/Web-Reversing-Tools/facebook__memlab) | ✅ |
 | [fcavallarin/wirebrowser](https://github.com/fcavallarin/wirebrowser) | [fcavallarin__wirebrowser](https://github.com/Web-Reversing-Tools/fcavallarin__wirebrowser) | ✅ |
 | [frida/frida](https://github.com/frida/frida) | [frida__frida](https://github.com/Web-Reversing-Tools/frida__frida) | ⚠️ push |
 | [frida/frida-gum](https://github.com/frida/frida-gum) | [frida__frida-gum](https://github.com/Web-Reversing-Tools/frida__frida-gum) | ⚠️ push |
@@ -65,6 +63,8 @@ Mirrors preserve upstream `LICENSE` and history verbatim — this is an archive,
 | [lexiforest/curl_cffi](https://github.com/lexiforest/curl_cffi) | [lexiforest__curl_cffi](https://github.com/Web-Reversing-Tools/lexiforest__curl_cffi) | ⚠️ push |
 | [lief-project/LIEF](https://github.com/lief-project/LIEF) | [lief-project__LIEF](https://github.com/Web-Reversing-Tools/lief-project__LIEF) | ⚠️ push |
 | [liriliri/eruda](https://github.com/liriliri/eruda) | [liriliri__eruda](https://github.com/Web-Reversing-Tools/liriliri__eruda) | ✅ |
+| [meta/jscodeshift](https://github.com/meta/jscodeshift) | [meta__jscodeshift](https://github.com/Web-Reversing-Tools/meta__jscodeshift) | ⚠️ push |
+| [meta/memlab](https://github.com/meta/memlab) | [meta__memlab](https://github.com/Web-Reversing-Tools/meta__memlab) | ⚠️ push |
 | [microsoft/playwright](https://github.com/microsoft/playwright) | [microsoft__playwright](https://github.com/Web-Reversing-Tools/microsoft__playwright) | ⚠️ push |
 | [microsoft/vscode-js-debug](https://github.com/microsoft/vscode-js-debug) | [microsoft__vscode-js-debug](https://github.com/Web-Reversing-Tools/microsoft__vscode-js-debug) | ⚠️ push |
 | [mindedsecurity/JStillery](https://github.com/mindedsecurity/JStillery) | [mindedsecurity__JStillery](https://github.com/Web-Reversing-Tools/mindedsecurity__JStillery) | ✅ |
@@ -73,7 +73,7 @@ Mirrors preserve upstream `LICENSE` and history verbatim — this is an archive,
 | [musaspacecadet/cdpx](https://github.com/musaspacecadet/cdpx) | [musaspacecadet__cdpx](https://github.com/Web-Reversing-Tools/musaspacecadet__cdpx) | ✅ |
 | [niespodd/browser-fingerprinting](https://github.com/niespodd/browser-fingerprinting) | [niespodd__browser-fingerprinting](https://github.com/Web-Reversing-Tools/niespodd__browser-fingerprinting) | ✅ |
 | [nowsecure/r2frida](https://github.com/nowsecure/r2frida) | [nowsecure__r2frida](https://github.com/Web-Reversing-Tools/nowsecure__r2frida) | ⚠️ push |
-| [phuslu/nginx-ssl-fingerprint](https://github.com/phuslu/nginx-ssl-fingerprint) | [phuslu__nginx-ssl-fingerprint](https://github.com/Web-Reversing-Tools/phuslu__nginx-ssl-fingerprint) | ✅ |
+| [phuslu/nginx-ssl-fingerprint](https://github.com/phuslu/nginx-ssl-fingerprint) | [phuslu__nginx-ssl-fingerprint](https://github.com/Web-Reversing-Tools/phuslu__nginx-ssl-fingerprint) | ⚠️ push |
 | [pionxzh/wakaru](https://github.com/pionxzh/wakaru) | [pionxzh__wakaru](https://github.com/Web-Reversing-Tools/pionxzh__wakaru) | ⚠️ push |
 | [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) | [puppeteer__puppeteer](https://github.com/Web-Reversing-Tools/puppeteer__puppeteer) | ⚠️ push |
 | [react/react](https://github.com/react/react) | [react__react](https://github.com/Web-Reversing-Tools/react__react) | ⚠️ push |
